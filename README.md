@@ -175,6 +175,4 @@ msiexec /quiet /qn /i C:\xampp\htdocs\omrs\images\privesc.msi
 - Protect the admin panel - add CAPTCHA, rate limiting, and MFA
 - Audit /images folder - remove sensitive files and enforce access controls.
 
----
 
-*Report by Marcotech Cyber Solutions LTD | Confidential & Proprietary*
